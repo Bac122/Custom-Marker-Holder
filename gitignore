@@ -1,0 +1,38 @@
+# ─── Operating system junk ───────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+*~
+
+# ─── AutoCAD / DWG temp & backup files ───────────────────
+*.bak
+*.bk!
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
+
+# ─── Autodesk Inventor (if used) ─────────────────────────
+OldVersions/
+*.lck
+*.ipj.lck
+
+# ─── Fusion 360 / general CAD locks ──────────────────────
+*.f3d.lock
+
+# ─── Slicer / 3D-printing output ─────────────────────────
+# G-code is large and regenerated from STL, so it's usually
+# not worth versioning. Delete these lines if you DO want it.
+*.gcode
+*.gco
+*.gx
+
+# ─── Misc / editors ──────────────────────────────────────
+*.tmp
+*.swp
+*.log
+
+# NOTE: .dwg, .step/.stp, .stl, and .3mf are your deliverables
+# and are intentionally NOT ignored — they stay in the repo.
